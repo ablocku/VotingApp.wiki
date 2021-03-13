@@ -9,6 +9,6 @@
 * Bug reporting: -cand vor aparea-;
 * Pentru meet-uri am folosit Microsoft Teams;
 * Design Patterns: am utilizat designul "Model-View-ViewModel" with Clean Arhitecture:
-  * Presentation - Layout-ul aplicației care comuncia cu AndroidViewModel
-  * Domain - Comunicarea intre AndroidViewModel si bazele de date prin repository, mediator, usecases
-  * Data - Bazele de date cu Modelele (Entitatile)
+  * Presentation - Layout-ul aplicației care comunică cu AndroidViewModel
+  * Domain - Comunicarea între AndroidViewModel și bazele de date prin Repository, Mediator și UseCases
+  * Data - Bazele de date cu Modelele(Entitățile)
