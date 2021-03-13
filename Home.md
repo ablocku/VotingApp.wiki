@@ -8,7 +8,7 @@
 * Teste automate: -de completat-;
 * Bug reporting: -cand vor aparea-;
 * Pentru meet-uri am folosit Microsoft Teams;
-* Design Patterns: am utilizat designul "Model-View-Controller".
-  * Model - Clasa User
-  * View - Layout-ul aplicației
-  * Control - Evenimentele aplicației
+* Design Patterns: am utilizat designul "Model-View-ViewModel" with Clean Arhitecture:
+  * Presentation - Layout-ul aplicației care comuncia cu AndroidViewModel
+  * Domain - Comunicarea intre AndroidViewModel si bazele de date prin repository, mediator, usecases
+  * Data - Bazele de date cu Modelele (Entitatile)
