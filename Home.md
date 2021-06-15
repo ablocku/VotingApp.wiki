@@ -3,7 +3,7 @@
 ### În acest wiki vom trece prin procesul de dezvoltare al aplicației:
 * Backlog, disponibil [aici](https://github.com/ablocku/VotingApp/projects/1);
 * [User stories](https://github.com/ablocku/VotingApp/wiki/User-Stories);
-* UML: -de completat-;
+* UML: [->](https://github.com/ablocku/VotingApp/blob/main/docs/plan/MicrosoftTeams-image%20(1).png);
 * Source control: Github, toate commit-urile si branch-urile fiind disponibile pe [pagina principală](https://github.com/ablocku/VotingApp);
 * Teste automate: -de completat-;
 * Bug reporting: -cand vor aparea-;
